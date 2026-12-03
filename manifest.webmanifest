@@ -1,0 +1,11 @@
+{
+  "name": "براعم المستقبل",
+  "short_name": "براعم",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8ff",
+  "theme_color": "#2463a6",
+  "description": "تطبيق تعليمي ممتع للأطفال"
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#2463a6">
+  <meta name="description" content="براعم المستقبل - تطبيق تعليمي ممتع للأطفال">
+  <title>براعم المستقبل</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark">🌱</div>
+    <div><h1>براعم المستقبل</h1><p>نتعلّم ونلعب ونكبر معاً</p></div>
+  </header>
+
+  <main>
+    <section class="welcome card">
+      <div><span class="eyebrow">مرحباً يا بطل!</span><h2>هيا نكتشف أشياء جديدة اليوم</h2>
+      <p>اختر نشاطك المفضل وابدأ التعلّم بطريقة ممتعة.</p></div>
+      <div class="welcome-art" aria-hidden="true">🧒📚</div>
+    </section>
+
+    <section class="section">
+      <h2>ماذا سنتعلّم؟</h2>
+      <div class="tiles">
+        <button class="tile blue" data-view="letters"><span>أ ب ت</span><b>الحروف</b><small>نتعرّف على الحروف العربية</small></button>
+        <button class="tile orange" data-view="numbers"><span>١ ٢ ٣</span><b>الأرقام</b><small>نتعلّم العدّ والأرقام</small></button>
+        <button class="tile green" data-view="animals"><span>🐱 🐘</span><b>الحيوانات</b><small>نتعرّف على أصدقائنا</small></button>
+        <button class="tile purple" data-view="quiz"><span>⭐ ❓</span><b>اختبر نفسك</b><small>أسئلة قصيرة وممتعة</small></button>
+      </div>
+    </section>
+
+    <section id="activity" class="card activity" aria-live="polite">
+      <div class="activity-head"><div><span class="eyebrow">نشاط اليوم</span><h2 id="activity-title">الحروف العربية</h2></div><span class="pill">🌟 تعلّم بالمرح</span></div>
+      <div id="activity-content" class="activity-content">
+        <p>اضغط على أحد الحروف لتسمع اسمه.</p>
+        <div class="items" id="letter-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>صُمّم بحب لأطفالنا ❤️</p><small>براعم المستقبل</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
